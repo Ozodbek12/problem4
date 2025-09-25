@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int a = 189;
+    char b = 'B';
+
+
+    float Float = a/3;
+    int decimal = int(b);
+    float Number = (a+int(b))/5;
+    int position = (a/10) - 1 + int(b);
+    char Character = char(position);
+
+    cout << decimal << endl;
+    cout << Number << endl;
+    cout << Float << endl;
+    cout << Character << endl;
+
+    return 0;
+}
